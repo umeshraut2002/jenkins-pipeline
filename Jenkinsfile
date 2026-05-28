@@ -4,7 +4,9 @@ pipeline {
     }
     stages {
         stage ('hellp') {
-            sh 'echo "Hello Jenkins"'
+            steps{
+                sh 'echo "Hello Jenkins"'
+            }
         }
     }
 }
